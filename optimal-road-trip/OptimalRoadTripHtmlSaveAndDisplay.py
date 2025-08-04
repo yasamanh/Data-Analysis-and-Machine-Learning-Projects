@@ -339,6 +339,8 @@ def run_genetic_algorithm(generations=5000, population_size=100):
         population = new_population
     return current_best_genome
 
+def hello_world():
+    print("hello_world")
 
 if __name__ == '__main__':
     # If this file exists, read the data stored in it - if not then collect data by asking google
